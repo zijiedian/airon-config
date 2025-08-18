@@ -1,0 +1,106 @@
+[
+    {
+        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+        "name": "\u7535\u5f71\u5929\u5802\u8d44\u6e90",
+        "detail": "http://caiji.dyttzyapi.com",
+        "key": "dyttzy"
+    },
+    {
+        "api": "https://json.heimuer.xyz/api.php/provide/vod",
+        "name": "\u9ed1\u6728\u8033",
+        "detail": "https://heimuer.tv",
+        "key": "heimuer"
+    },
+    {
+        "api": "http://cj.rycjapi.com/api.php/provide/vod",
+        "name": "\u5982\u610f\u8d44\u6e90",
+        "key": "ruyi"
+    },
+    {
+        "api": "https://bfzyapi.com/api.php/provide/vod",
+        "name": "\u66b4\u98ce\u8d44\u6e90",
+        "key": "bfzy"
+    },
+    {
+        "api": "https://tyyszy.com/api.php/provide/vod",
+        "name": "\u5929\u6daf\u8d44\u6e90",
+        "key": "tyyszy"
+    },
+    {
+        "api": "http://ffzy5.tv/api.php/provide/vod",
+        "name": "\u975e\u51e1\u5f71\u89c6",
+        "detail": "http://ffzy5.tv",
+        "key": "ffzy"
+    },
+    {
+        "api": "https://360zy.com/api.php/provide/vod",
+        "name": "360\u8d44\u6e90",
+        "key": "zy360"
+    },
+    {
+        "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+        "name": "\u8305\u53f0\u8d44\u6e90",
+        "key": "maotaizy"
+    },
+    {
+        "api": "https://wolongzyw.com/api.php/provide/vod",
+        "name": "\u5367\u9f99\u8d44\u6e90",
+        "key": "wolong"
+    },
+    {
+        "api": "https://jszyapi.com/api.php/provide/vod",
+        "name": "\u6781\u901f\u8d44\u6e90",
+        "detail": "https://jszyapi.com",
+        "key": "jisu"
+    },
+    {
+        "api": "https://dbzy.tv/api.php/provide/vod",
+        "name": "\u8c46\u74e3\u8d44\u6e90",
+        "key": "dbzy"
+    },
+    {
+        "api": "https://mozhuazy.com/api.php/provide/vod",
+        "name": "\u9b54\u722a\u8d44\u6e90",
+        "key": "mozhua"
+    },
+    {
+        "api": "https://www.mdzyapi.com/api.php/provide/vod",
+        "name": "\u9b54\u90fd\u8d44\u6e90",
+        "key": "mdzy"
+    },
+    {
+        "api": "https://api.zuidapi.com/api.php/provide/vod",
+        "name": "\u6700\u5927\u8d44\u6e90",
+        "key": "zuid"
+    },
+    {
+        "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+        "name": "\u6a31\u82b1\u8d44\u6e90",
+        "key": "yinghua"
+    },
+    {
+        "api": "https://api.wujinapi.me/api.php/provide/vod",
+        "name": "\u65e0\u5c3d\u8d44\u6e90",
+        "key": "wujin"
+    },
+    {
+        "api": "https://wwzy.tv/api.php/provide/vod",
+        "name": "\u65fa\u65fa\u77ed\u5267",
+        "key": "wwzy"
+    },
+    {
+        "api": "https://ikunzyapi.com/api.php/provide/vod",
+        "name": "iKun\u8d44\u6e90",
+        "key": "ikun"
+    },
+    {
+        "api": "https://cj.lziapi.com/api.php/provide/vod",
+        "name": "\u91cf\u5b50\u8d44\u6e90\u7ad9",
+        "key": "lzi"
+    },
+    {
+        "api": "https://zy.xmm.hk/api.php/provide/vod",
+        "name": "\u5c0f\u732b\u54aa\u8d44\u6e90",
+        "key": "xiaomaomi"
+    }
+]
